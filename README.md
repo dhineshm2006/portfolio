@@ -1,8 +1,16 @@
 # portfolio
 
 
-ABOUT ME:      
-     AI & Data Science student interested in data analytics and problem-solving.
+ABOUT ME:     
+        
+     * I'm a final-year BSc Artificial Intelligence student from Hindustan college of arts and science.                                          
+     * Interested in [Natural Language Processing,Computer Vision,python,SQL,MS Excel]
+     * I'm an aspiring AI/ML developer who wants to build practical solutions to real-world problems.
+
+- 🎓 Final-year BSc AI student
+- 🔍 Interests: NLP, Computer Vision, Machine Learning
+- 💼 Open to AI/ML internships and entry-level roles
+- 📫 Reach me: dhineshm149@gmail.com
 
 
 MY SKILLS:
@@ -10,6 +18,8 @@ MY SKILLS:
    * SQL
    * MS Excel
    * Power BI
+   * Natural Language Processing
+   * Computer Vision
 
 
 MY PROJECTS:
