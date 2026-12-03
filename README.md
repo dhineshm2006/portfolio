@@ -1,4 +1,4 @@
-# portfolio
+i8# portfolio
 
 
 ABOUT ME:     
@@ -30,5 +30,5 @@ MY PROJECTS:
 CONTACT:
 
 GitHub.  :https://github.com/dhineshm2006
-LinkedIn :
+LinkedIn :linkedin.com/in/dhinesh-m-
 Email.   : dhineshm149@gmail.com
