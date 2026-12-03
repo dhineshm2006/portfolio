@@ -19,5 +19,6 @@ MY PROJECTS:
 
 CONTACT:
 
-GitHub:
- LinkedIn | Email
+GitHub.  :https://github.com/dhineshm2006
+LinkedIn :
+Email.   : dhineshm149@gmail.com
